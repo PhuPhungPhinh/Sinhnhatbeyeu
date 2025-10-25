@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sinh Nhật Em Yêu</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- TRANG 1: NHẬP NGÀY -->
+  <!-- THAY TOÀN BỘ PHẦN TRANG 1 BẰNG ĐOẠN NÀY -->
+
+<!-- THAY TOÀN BỘ TRONG #page1 -->
+<div id="page1" class="page active">
+  <div class="container">
+    <img src="3.jpg" alt="Em yêu" class="photo" onerror="this.src='https://via.placeholder.com/100?text=Photo'">
+    <h2>Nhập ngày sinh<br>của em iu đi...</h2>
+    
+    <!-- HIỂN THỊ DD-MM-YYYY -->
+    <div class="input-box">
+      <input type="text" id="birthday" placeholder="DD-MM-YYYY" readonly 
+             style="font-size:1.2rem; font-weight:600; letter-spacing:2px; color:#d6305c;">
+    </div>
+
+    <div class="keypad">
+      <div class="key" data-num="1">1</div>
+      <div class="key" data-num="2">2</div>
+      <div class="key" data-num="3">3</div>
+      <div class="key" data-num="4">4</div>
+      <div class="key" data-num="5">5</div>
+      <div class="key" data-num="6">6</div>
+      <div class="key" data-num="7">7</div>
+      <div class="key" data-num="8">8</div>
+      <div class="key" data-num="9">9</div>
+      <div class="key clear">Xóa</div>
+      <div class="key" data-num="0">0</div>
+      <div class="key enter">ENTER</div>
+    </div>
+  </div>
+</div>
+
+  <!-- TRANG 2: CHÚC MỪNG -->
+  <div id="page2" class="page">
+    <div class="congrats">
+      <h1>CHÚC MỪNG SINH NHẬT CÔNG CHÚA!</h1>
+      <h3 id="name">Ngọc Linh của anh </h3>
+      <img src="2.jpg" alt="Công chúa" class="big-photo" onerror="this.src='https://via.placeholder.com/220x280?text=Photo'">
+      <button class="gift-btn" onclick="nextPage('page3')">Bấm zô đây bé iu </button>
+    </div>
+  </div>
+
+  <!-- TRANG 3: THIỆP -->
+  <div id="page3" class="page card-page">
+    <h1>CHÚC MỪNG SINH NHẬT CÔNG CHÚA!</h1>
+    <h3 id="name2">Ngọc Linh của anh</h3>
+    <div class="card" onclick="this.classList.toggle('open')">
+      <div class="card-inner">
+        <div class="card-front">
+          <p>
+            Đây là tấm thiệp onlne anh làm<br>
+            Dành tặng riêng cho Muối yêu của anh<br>
+            Nhân ngày sinh nhật của em bé <br>
+            Mong em luôn vui vẻ và hạnh phúc<br>
+            Luôn xinh đẹp và đáng yêu trong<br>
+            mắt anh nhé! <br>
+            mãi mãi là cô bé<br>
+            ngốc nghếch, dễ thương ❤️<br>
+            Bấm zô đi nào bé iu vẫn còn đó❤️❤️ !
+          </p>
+        </div>
+        <div class="card-back">
+          <p>Muối yêu của anh hãy mãi là cô gái tốt bụng,đáng yêu hay bướng bỉnh và lì đòn của anh nhé ,trong mắt anh em mãi là em bé 
+            luôn nũng nịu và hay hơn dỗi cũng là một người con gái thương anh rất nhiều nên anh hi vọng sau này có thể rước em về làm 
+            Công chúa của anh ❤️❤️!
+             </p>
+          <p><strong>Anh yêu em nhiều lắm baby ❤️!</strong></p>
+
+        </div>
+      </div>
+    </div>
+ 
+  </div>
+
+  <!-- TRANG 4: ẢNH RẢI RÁC -->
+  <div id="page4" class="page">
+    <div class="photo-grid" id="photoGrid"></div>
+  </div>
+
+  <!-- Nhạc nền -->
+  <audio id="bgMusic" loop>
+    <source src="music.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
